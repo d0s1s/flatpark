@@ -30,8 +30,8 @@ modules:
         only-arches:
           - x86_64
         url: https://github.com/JumpLink/beifahrer/releases/download/v0.1.41/beifahrer-0.1.41-linux-x86_64-flatpak.tar.gz
-        sha256: 8d7f95dabf68e6c3c4e59bf167b4346ada907d9b244956ce22fe7297f1a78ca5
-        size: 584128
+        sha256: dc84ea5c836102c09703cc3617c0c4b5bc922267ef7e1a0ee8069358a896374f
+        size: 584127
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
